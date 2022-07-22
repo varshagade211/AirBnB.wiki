@@ -1,1 +1,1 @@
-Welcome to the AirBnB wiki!
+Welcome to the airbnb- spots wiki!
