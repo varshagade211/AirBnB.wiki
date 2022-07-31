@@ -1,9 +1,21 @@
+### Auth Functinality-
+   * Users can sign up, log in, and log out.
+   * Users must log in to use certain features.
 
-*  Sign Up and create unique acount for user as owner/renter
-*  login user
-*  Owner user can create spots to rent out. Provide all necessary information including images, description, location and price
-*  Any user can view all available spots to rent out
-*  Any logged in user can create/update/delete booking of spot. Obviously booking has to be user's.
-*  Any logged in user can add/update/delete review for any of his/her booking with images and star rating
-*  Any user can search spots with specific criterias such as price, location etc.
+### Spots-
+  * Create a spot.
+  * Get a list of all spots.
+  * Update a spot.
+  * Delete a spot if user is owner of the spot
+
+### Images-
+  * Create a image to certain spot.
+  * Get a list of all spot's images.
+  * Delete a spot's image if user is owner of the spot.
+  * Add more images to spot if user is owner of the spot.
+
+
+
+
+
 
