@@ -3,22 +3,20 @@
     store = {
         session: {},
         spots: {
-            spotId: {
-                spotData,
-                reviews:{
-                    reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-                },
-                images: {normalizedImageData}
-            },
-        }
-        bookings: {
-            bookingId: {
-                bookingData,
-                user: {userData of user that booked}.
-                spot: {spotData for the booking}
+             spots: {
+               spotData,
+               user: {userData for who is owner}
+             },
+             userSpots:{
+                 userSpotData
+             }
+             userSpots: {normalizedUserSpotsData}
+             spots: {normalizedSpotData}
+            }, 
+        images: {
+            images: {
+                imageData,
+                spot: {spotData for to add or remove specific spot's images}
             },
         }
     }
